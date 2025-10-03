@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+*.manifest
+*.spec
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so don't need to be tracked
+build_*/
+SparePartsPOS*.spec
+
+# Virtual environments
+/.venv
+/venv
+/env
+
+# Editor / OS files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.psess
+*.sln
+Thumbs.db
+.DS_Store
+
+# SQLite database
+pos_data.sqlite3
+
+# Distribution directories
+dist_*/
+
+# Keys, credentials, exports
+*.pem
+*.key
+credentials.json
+
+# Logs
+*.log
+logs/
+
+# Other
+__pycache__/
+*.sqlite3
+*.db
+
+# Keep these if you want to track built windows exe for releases
+!dist_32bit/SparePartsPOS_32bit.exe
+
+# Local virtual environments found in this workspace
+.venv32/
+.venv32_pyqt5/
+
+# Specific build/dist folders produced by this project
+build_32bit/
+build_32bit_pyqt5/
+build_simple/
+dist/
+dist_32bit/
+dist_32bit_pyqt5/
+dist_simple/
